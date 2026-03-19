@@ -36,9 +36,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Techhyguy&theme=merko" alt="Stats" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Techhyguy/Techhyguy/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
+
 
 ## 🤝 Connect with me
 
