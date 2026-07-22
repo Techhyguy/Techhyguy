@@ -15,7 +15,7 @@
 
 <br/>
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me  
 
 - 🧠 I design and build **machine learning & AI systems** — from data pipelines to deployed models
 - 🛠️ Backend for my models is usually **FastAPI + PostgreSQL**, containerized with **Docker**
