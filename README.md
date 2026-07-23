@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4aa,100:0f9b8e&height=200&section=header&text=Techhyguy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20Machine%20Learning%20Engineer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4AA&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+with+ML+%26+Deep+Learning;Turning+Data+into+Decisions;Python+%7C+TensorFlow+%7C+PyTorch+%7C+FastAPI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?   font=Fira+Code&weight=600&size=22&pause=1000&color=00D4AA&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+with+ML+%26+Deep+Learning;Turning+Data+into+Decisions;Python+%7C+TensorFlow+%7C+PyTorch+%7C+FastAPI" alt="Typing SVG" />
 </a>
 
 <br/><br/>
